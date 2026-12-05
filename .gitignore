@@ -3,3 +3,4 @@ target/
 nfs/
 .venv/
 *.lock
+*.png

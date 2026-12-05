@@ -17,6 +17,7 @@ comfy-table = "7"
 rust_xlsxwriter = "0.79"
 chrono = "0.4"
 anyhow = "1"
+ctrlc = "3"
 
 [profile.release]
 opt-level = 3
