@@ -1,1 +1,5 @@
 *.xlsx
+target/
+nfs/
+.venv/
+*.lock

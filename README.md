@@ -41,3 +41,13 @@ python hash_compare.py ./dossier1 ./dossier2 --output resultat.xlsx
   - Fichiers uniquement dans le dossier 1
   - Fichiers uniquement dans le dossier 2
 
+
+## Version Rust (rapide)
+
+```bash
+cargo build --release
+./target/release/hash_compare dossier1 dossier2 [-a blake3|md5|sha1|sha256] [-o out.xlsx] [-j threads] [--full]
+```
+
+- Hash parallèle (rayon), blake3 par défaut.
+- Pré-filtre par taille : les fichiers dont la taille est unique ne sont pas lus (colonne hash vide). `--full` force le hash de tous les fichiers.

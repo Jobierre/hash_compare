@@ -1,0 +1,24 @@
+[package]
+name = "hash_compare"
+version = "2.0.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rayon = "1"
+walkdir = "2"
+blake3 = { version = "1", features = ["rayon", "mmap"] }
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+hex = "0.4"
+indicatif = { version = "0.17", features = ["rayon"] }
+comfy-table = "7"
+rust_xlsxwriter = "0.79"
+chrono = "0.4"
+anyhow = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
